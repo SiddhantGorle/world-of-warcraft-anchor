@@ -321,4 +321,4 @@ not a permanent unban.
 
 ---
 
-*world-of-warcraft-anchor · Updated 2026-12-05 · Shared under the MIT License*
+*world-of-warcraft-anchor · Updated 2026-12-06 · Shared under the MIT License*
